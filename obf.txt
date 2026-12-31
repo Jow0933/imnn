@@ -1,6 +1,6 @@
 -- This file was protected using Luraph Obfuscator v15.2 [https://lura.ph/]
 
-local KEY = "gscriptsboost"
+local KEY = "KEYLESS"
 if getgenv then getgenv().SCRIPT_KEY = KEY end
 _G.SCRIPT_KEY = KEY
 SCRIPT_KEY = KEY
